@@ -1,0 +1,14 @@
+{
+  "name": "job-apply-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Edge/Chromium extension that fills job applications for review and never submits them.",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "test": "node --test tests/unit",
+    "test:e2e": "node tests/e2e/run.mjs && node tests/e2e/workday-form.mjs && node tests/e2e/reload.mjs && node tests/e2e/off.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+test-results/
+# Personal data: generated locally, never committed
+extension/data/profile.json
+extension/data/resume.pdf

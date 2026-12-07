@@ -1,0 +1,53 @@
+{
+  "firstName": "First",
+  "lastName": "Last",
+  "fullName": "First Last",
+  "email": "you@example.com",
+  "phone": "9999999999",
+  "phoneCountryCode": "+91",
+  "address": "Noida, Uttar Pradesh, India",
+  "addressLine1": "Noida",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "postalCode": "201301",
+  "country": "India",
+  "nationality": "Indian",
+  "citizenship": "India",
+  "linkedin": "https://www.linkedin.com/in/your-handle/",
+  "github": "https://github.com/your-handle",
+  "portfolio": "https://your-handle.example.org/",
+  "currentCompany": "Company",
+  "currentTitle": "Software Engineer",
+  "totalExperienceYears": "3",
+  "degree": "B.Tech",
+  "fieldOfStudy": "Computer Science",
+  "university": "University name",
+  "graduationYear": "2023",
+  "educationStartYear": "2019",
+  "resumeFileName": "",
+  "employers": ["Company"],
+  "parserNoise": ["Acme Insurance"],
+  "workHistory": [
+    { "title": "Software Engineer", "company": "Company", "location": "Noida", "from": "04/2025", "current": true, "description": "One or two sentences from the work-experience section of your resume." },
+    { "title": "Developer", "company": "Previous Company", "location": "Gurugram", "from": "09/2023", "to": "04/2025", "current": false, "description": "Sentences from this role on your resume." }
+  ],
+  "education": [
+    { "school": "University name", "searchText": "Univ", "optionText": "Equivalent school option", "optionTextAliases": [], "parsedSchoolAliases": [], "degree": "Bachelors", "fieldOfStudy": "Computer Science", "fieldOfStudyOption": "", "from": "2019", "to": "2023" }
+  ],
+  "screeningAnswers": { "employerHistory": "", "relativesAtEmployer": "", "jobLocationEligibility": "", "futureSponsorship": "", "applicationAccommodation": "", "over18": "" },
+  "defaultAnswers": { "currentSalary": "1200000", "expectedSalary": "1500000", "noticePeriod": "30 days", "experienceBand": "2-3 years" },
+  "employerAnswers": [
+    {
+      "match": { "company": "Example Corp", "path": "/examplecorp" },
+      "answers": { "preferredLocation": "Bangalore", "noticePeriod": "30 days", "expectedSalary": "2500000", "gender": "Male", "website": "https://github.com/your-handle", "governmentOfficial": "No" }
+    }
+  ],
+  "languageSkills": [
+    { "name": "English", "fluent": true, "level": "Fluent" },
+    { "name": "Hindi", "fluent": true, "level": "Fluent" }
+  ],
+  "skills": "C#, TypeScript, React",
+  "languages": "English, Hindi",
+  "authorizedToWorkInIndia": true,
+  "requiresSponsorship": false
+}

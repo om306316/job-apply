@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Job Apply Assistant options</title>
+  <style>
+    body { font: 14px/1.5 system-ui, "Segoe UI", sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px; }
+    textarea { width: 100%; height: 360px; font: 12px/1.4 Consolas, monospace; box-sizing: border-box; }
+    button { padding: 6px 14px; margin-right: 8px; }
+    #status { margin-top: 10px; color: #18794e; }
+  </style>
+</head>
+<body>
+  <h1>Job Apply Assistant</h1>
+  <p>By default the extension uses <code>data/profile.json</code> and <code>data/resume.pdf</code> from its folder. Values saved here override them on this browser only.</p>
+  <h2>Profile (JSON)</h2>
+  <textarea id="profile" spellcheck="false" aria-label="Profile JSON"></textarea>
+  <p><button id="save">Save profile</button><button id="reset">Use files from the extension folder</button></p>
+  <h2>Resume (PDF)</h2>
+  <p><input id="resume" type="file" accept="application/pdf" aria-label="Resume PDF"> <span id="resumeName"></span></p>
+  <div id="status" role="status"></div>
+  <script src="options.js"></script>
+</body>
+</html>

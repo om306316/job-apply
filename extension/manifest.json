@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Job Apply Assistant",
+  "version": "1.0.0",
+  "description": "Fills job applications from your profile and resume. Only advances a step when you choose Continue; never submits.",
+  "permissions": ["storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Job Apply Assistant: turn on/off for this tab" },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "js": ["shared/rules.js", "content/ui.js", "content/filler.js"],
+      "all_frames": true,
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://opening-room-om306316.web.app/*", "https://opening-room-om306316.firebaseapp.com/*"],
+      "js": ["shared/rules.js", "content/ui.js", "content/radar.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
